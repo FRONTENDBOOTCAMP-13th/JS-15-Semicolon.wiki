@@ -1,5 +1,7 @@
-# 축제 정보 공유 서비스앱, 여기갈래? 
+## 축제 정보 공유 서비스앱, 여기갈래? 서비스 보러 가기
 https://likelion-develop.netlify.app/
+
+## TEAM MEMBERS
 
 ## TEAM MEMBERS
 | **이훈진**                                                                                    | **임지윤**                                                                                   | **장아영**                                                                                   |
